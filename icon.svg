@@ -1,0 +1,61 @@
+<!-- Live2D Mate icon: an original chibi desktop pet with a speech bubble and sparkles. -->
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="l2dm-icon-hair" x1="9" y1="8" x2="23" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC7FF"/>
+      <stop offset="0.55" stop-color="#4E8BF0"/>
+      <stop offset="1" stop-color="#3A6BD6"/>
+    </linearGradient>
+    <linearGradient id="l2dm-icon-face" x1="16" y1="13.5" x2="16" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EE"/>
+      <stop offset="1" stop-color="#FFE6CE"/>
+    </linearGradient>
+    <linearGradient id="l2dm-icon-body" x1="16" y1="25.5" x2="16" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4C8BEB"/>
+      <stop offset="1" stop-color="#2E5BBE"/>
+    </linearGradient>
+    <linearGradient id="l2dm-icon-bubble" x1="27" y1="3.6" x2="27" y2="11.2" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FE6F2"/>
+      <stop offset="1" stop-color="#2CC6DC"/>
+    </linearGradient>
+    <linearGradient id="l2dm-icon-spark" x1="5" y1="5.4" x2="10" y2="10.8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FD4FF"/>
+      <stop offset="1" stop-color="#4A8CF0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(18 18.2) scale(0.93) translate(-18 -18.2)">
+    <!-- ahoge -->
+    <path d="M16.1 9.4C15.1 7.1 16.3 4.9 19.2 4.9C17.5 5.9 17.0 7.2 17.7 9.4Z" fill="url(#l2dm-icon-hair)"/>
+    <!-- head hair -->
+    <ellipse cx="16" cy="18.3" rx="10.2" ry="10" fill="url(#l2dm-icon-hair)"/>
+    <!-- face -->
+    <ellipse cx="16" cy="20.9" rx="7.2" ry="7" fill="url(#l2dm-icon-face)"/>
+    <!-- bangs -->
+    <path d="M8.8 18.7C9.1 14.2 12 10.9 16 10.9C20 10.9 22.9 14.2 23.2 18.7C22.2 17.2 21 16.1 19.6 15.3C19.4 17 18.5 18.3 17.1 19.1C17 17.7 16.4 16.5 15.4 15.6C13.1 16.5 10.6 17.6 8.8 18.7Z" fill="url(#l2dm-icon-hair)"/>
+    <!-- hair sheen -->
+    <path d="M10.9 12.8C12.2 11.4 13.8 10.5 15.6 10.3" stroke="#D8F0FF" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+    <!-- body / hoodie -->
+    <path d="M8.4 29.7C8.4 27.3 11.6 26.3 16 26.3C20.4 26.3 23.6 27.3 23.6 29.7V31.5C23.6 32.1 23.1 32.6 22.5 32.6H9.5C8.9 32.6 8.4 32.1 8.4 31.5Z" fill="url(#l2dm-icon-body)"/>
+    <path d="M14.9 27.4L16 29.6L17.1 27.4H18.9L16.9 30.6C16.6 31.1 15.4 31.1 15.1 30.6L13.1 27.4Z" fill="#FFF7EC" opacity="0.92"/>
+    <!-- eyes -->
+    <ellipse cx="12.4" cy="21.2" rx="1.9" ry="2.45" fill="#243A72"/>
+    <ellipse cx="19.6" cy="21.2" rx="1.9" ry="2.45" fill="#243A72"/>
+    <circle cx="11.75" cy="20.35" r="0.72" fill="#FFFFFF"/>
+    <circle cx="18.95" cy="20.35" r="0.72" fill="#FFFFFF"/>
+    <circle cx="13.0" cy="22.35" r="0.38" fill="#A9DCFF"/>
+    <circle cx="20.2" cy="22.35" r="0.38" fill="#A9DCFF"/>
+    <!-- blush -->
+    <ellipse cx="10.5" cy="24.1" rx="1.55" ry="0.85" fill="#FF9DB2" opacity="0.72"/>
+    <ellipse cx="21.5" cy="24.1" rx="1.55" ry="0.85" fill="#FF9DB2" opacity="0.72"/>
+    <!-- mouth -->
+    <path d="M14.5 24.5C15 26.6 17 26.6 17.5 24.5C16.6 25 15.4 25 14.5 24.5Z" fill="#E26379"/>
+    <!-- speech bubble -->
+    <path d="M26.4 3.6H28.8C30.8 3.6 32.4 5.2 32.4 7.2V7.6C32.4 9.6 30.8 11.2 28.8 11.2H27.2L24.3 13.5C23.8 13.9 23.1 13.6 23.1 12.9V10.6C22.9 9.9 22.8 8.8 22.8 7.6V7.2C22.8 5.2 24.4 3.6 26.4 3.6Z" fill="url(#l2dm-icon-bubble)"/>
+    <circle cx="25.3" cy="7.3" r="1" fill="#FFFFFF"/>
+    <circle cx="27.6" cy="7.3" r="1" fill="#FFFFFF"/>
+    <circle cx="29.9" cy="7.3" r="1" fill="#FFFFFF"/>
+    <!-- sparkles -->
+    <path d="M7.5 5.4L8.35 7.25L10.2 8.1L8.35 8.95L7.5 10.8L6.65 8.95L4.8 8.1L6.65 7.25Z" fill="url(#l2dm-icon-spark)"/>
+    <path d="M5.0 12.7L5.5 13.75L6.55 14.25L5.5 14.75L5.0 15.8L4.5 14.75L3.45 14.25L4.5 13.75Z" fill="#45D9E7"/>
+  </g>
+</svg>

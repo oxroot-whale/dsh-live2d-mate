@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Live2D 桌宠",
+    "description": "浮动在 DSH Web GUI 上的 Live2D 桌宠：点击或轻触可播放动作与台词，拖动可移动位置，视线会跟随光标。当前会话运行、等待确认或结束时它会显示气泡，并在 DSH 报告未读失败时给出提醒。点击桌宠右上角的设置按钮（“打开桌宠设置”）可选择内置 Mark-kun 或自定义模型，用“导入文件夹”或“导入 ZIP”添加 Cubism 3/4 模型，并在“外观与行为”中调整“大小”“不透明度”等选项；“位置”可隐藏桌宠，角落的“Live2D 桌宠”胶囊按钮可恢复。模型与设置只保存在浏览器本地存储（IndexedDB 与 localStorage）中，不会上传。默认模型为 Mark-kun 示例数据（© Live2D Inc.），按其免费素材条款使用。需要 WebGL；不支持 Cubism 2（.model.json）模型。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

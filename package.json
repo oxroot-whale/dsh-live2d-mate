@@ -1,0 +1,72 @@
+{
+  "name": "dsh-live2d-mate",
+  "version": "1.0.0",
+  "description": "A customizable Live2D desktop pet for the DeepSeek Harness web GUI, with local model import and session-aware reactions.",
+  "license": "MIT",
+  "author": "oxroot-whale",
+  "homepage": "https://github.com/oxroot-whale/dsh-live2d-mate#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxroot-whale/dsh-live2d-mate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/oxroot-whale/dsh-live2d-mate/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "live2d",
+    "desktop-pet"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "assets/models/mark/README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pretest": "npm run build",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "pixi-live2d-display": "0.4.0",
+    "pixi.js": "6.5.10"
+  }
+}

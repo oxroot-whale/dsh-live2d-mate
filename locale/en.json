@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Live2D desktop pet",
+    "description": "A floating Live2D pet for the DSH Web GUI: click or tap it for motions and lines, drag it to move, and let it follow your cursor. It shows speech bubbles as the current session runs, waits for confirmation, or ends, and reacts to unread failures. Click the settings button at the pet’s top-right corner (“Open pet settings”) to pick the built-in Mark-kun model or import a custom Cubism 3/4 model with “Import folder” or “Import ZIP”, then adjust “Size”, “Opacity”, and reactions under “Appearance & behavior”. “Position” can hide the pet; the corner “Live2D desktop pet” chip restores it. Models and settings stay in browser storage (IndexedDB/localStorage) and are never uploaded. Default model: Mark-kun © Live2D Inc., used under its free material terms. Requires WebGL; Cubism 2 (.model.json) is unsupported.",
+    "detail": "docs/DETAIL.md"
+  }
+}
